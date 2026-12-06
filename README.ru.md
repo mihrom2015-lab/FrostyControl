@@ -1,4 +1,6 @@
 # Frosty Control
+[English](README.md) | [Русский](README.ru.md)
+
 
 Frosty Control — приложение для Windows, которое показывает состояние ИБП Ippon NA+ Frosty 1050 и отправляет ему команды по USB HID.
 
@@ -48,4 +50,4 @@ Frosty Control — приложение для Windows, которое пока�
 
 ## Лицензия
 
-MIT. Текст лицензии — в файле LICENSE.
+Распространяется по лицензии [MIT](LICENSE).

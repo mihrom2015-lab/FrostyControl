@@ -1,4 +1,6 @@
 # Frosty Control
+[English](README.md) | [Русский](README.ru.md)
+
 
 Frosty Control is a Windows desktop app for monitoring and controlling an Ippon NA+ Frosty 1050 UPS over USB HID.
 
@@ -48,4 +50,4 @@ The hardware and protocol notes are in read.md (Russian).
 
 ## License
 
-MIT. See LICENSE.
+Released under the [MIT License](LICENSE).
