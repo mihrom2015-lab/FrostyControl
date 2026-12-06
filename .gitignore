@@ -1,0 +1,21 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build outputs and packaged binaries
+build/
+dist/
+*.spec
+*.exe
+*.zip
+*.msi
+
+# Local settings and IDE files
+portable.ini
+.vscode/
+.idea/
+frosty-session*.csv
